@@ -1,0 +1,359 @@
+[
+    {
+      "timestamp": "2025-09-21T11:51:37.535Z",
+      "time_seconds": 0.00,
+      "sequence": 1001,
+      "eeg_value": 48.2,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.555Z",
+      "time_seconds": 0.02,
+      "sequence": 1002,
+      "eeg_value": 49.1,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.575Z",
+      "time_seconds": 0.04,
+      "sequence": 1003,
+      "eeg_value": 50.3,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.595Z",
+      "time_seconds": 0.06,
+      "sequence": 1004,
+      "eeg_value": 51.7,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.615Z",
+      "time_seconds": 0.08,
+      "sequence": 1005,
+      "eeg_value": 53.2,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.635Z",
+      "time_seconds": 0.10,
+      "sequence": 1006,
+      "eeg_value": 54.8,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.655Z",
+      "time_seconds": 0.12,
+      "sequence": 1007,
+      "eeg_value": 56.4,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.675Z",
+      "time_seconds": 0.14,
+      "sequence": 1008,
+      "eeg_value": 58.1,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.695Z",
+      "time_seconds": 0.16,
+      "sequence": 1009,
+      "eeg_value": 59.9,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.715Z",
+      "time_seconds": 0.18,
+      "sequence": 1010,
+      "eeg_value": 61.7,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.735Z",
+      "time_seconds": 0.20,
+      "sequence": 1011,
+      "eeg_value": 63.5,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.755Z",
+      "time_seconds": 0.22,
+      "sequence": 1012,
+      "eeg_value": 65.3,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.775Z",
+      "time_seconds": 0.24,
+      "sequence": 1013,
+      "eeg_value": 67.1,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.795Z",
+      "time_seconds": 0.26,
+      "sequence": 1014,
+      "eeg_value": 68.9,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.815Z",
+      "time_seconds": 0.28,
+      "sequence": 1015,
+      "eeg_value": 70.7,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.835Z",
+      "time_seconds": 0.30,
+      "sequence": 1016,
+      "eeg_value": 72.5,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.855Z",
+      "time_seconds": 0.32,
+      "sequence": 1017,
+      "eeg_value": 74.3,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.875Z",
+      "time_seconds": 0.34,
+      "sequence": 1018,
+      "eeg_value": 76.1,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.895Z",
+      "time_seconds": 0.36,
+      "sequence": 1019,
+      "eeg_value": 77.9,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.915Z",
+      "time_seconds": 0.38,
+      "sequence": 1020,
+      "eeg_value": 79.7,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.935Z",
+      "time_seconds": 0.40,
+      "sequence": 1021,
+      "eeg_value": 81.5,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.955Z",
+      "time_seconds": 0.42,
+      "sequence": 1022,
+      "eeg_value": 83.3,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.975Z",
+      "time_seconds": 0.44,
+      "sequence": 1023,
+      "eeg_value": 85.1,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:37.995Z",
+      "time_seconds": 0.46,
+      "sequence": 1024,
+      "eeg_value": 86.9,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.015Z",
+      "time_seconds": 0.48,
+      "sequence": 1025,
+      "eeg_value": 88.7,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.035Z",
+      "time_seconds": 0.50,
+      "sequence": 1026,
+      "eeg_value": 90.5,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.055Z",
+      "time_seconds": 0.52,
+      "sequence": 1027,
+      "eeg_value": 92.3,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.075Z",
+      "time_seconds": 0.54,
+      "sequence": 1028,
+      "eeg_value": 94.1,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.095Z",
+      "time_seconds": 0.56,
+      "sequence": 1029,
+      "eeg_value": 95.9,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.115Z",
+      "time_seconds": 0.58,
+      "sequence": 1030,
+      "eeg_value": 97.7,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.135Z",
+      "time_seconds": 0.60,
+      "sequence": 1031,
+      "eeg_value": 99.5,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.155Z",
+      "time_seconds": 0.62,
+      "sequence": 1032,
+      "eeg_value": 98.3,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.175Z",
+      "time_seconds": 0.64,
+      "sequence": 1033,
+      "eeg_value": 97.1,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.195Z",
+      "time_seconds": 0.66,
+      "sequence": 1034,
+      "eeg_value": 95.9,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.215Z",
+      "time_seconds": 0.68,
+      "sequence": 1035,
+      "eeg_value": 94.7,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.235Z",
+      "time_seconds": 0.70,
+      "sequence": 1036,
+      "eeg_value": 93.5,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.255Z",
+      "time_seconds": 0.72,
+      "sequence": 1037,
+      "eeg_value": 92.3,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.275Z",
+      "time_seconds": 0.74,
+      "sequence": 1038,
+      "eeg_value": 91.1,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.295Z",
+      "time_seconds": 0.76,
+      "sequence": 1039,
+      "eeg_value": 89.9,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.315Z",
+      "time_seconds": 0.78,
+      "sequence": 1040,
+      "eeg_value": 88.7,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.335Z",
+      "time_seconds": 0.80,
+      "sequence": 1041,
+      "eeg_value": 87.5,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.355Z",
+      "time_seconds": 0.82,
+      "sequence": 1042,
+      "eeg_value": 86.3,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.375Z",
+      "time_seconds": 0.84,
+      "sequence": 1043,
+      "eeg_value": 85.1,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.395Z",
+      "time_seconds": 0.86,
+      "sequence": 1044,
+      "eeg_value": 83.9,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.415Z",
+      "time_seconds": 0.88,
+      "sequence": 1045,
+      "eeg_value": 82.7,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.435Z",
+      "time_seconds": 0.90,
+      "sequence": 1046,
+      "eeg_value": 81.5,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.455Z",
+      "time_seconds": 0.92,
+      "sequence": 1047,
+      "eeg_value": 80.3,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.475Z",
+      "time_seconds": 0.94,
+      "sequence": 1048,
+      "eeg_value": 79.1,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.495Z",
+      "time_seconds": 0.96,
+      "sequence": 1049,
+      "eeg_value": 77.9,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.515Z",
+      "time_seconds": 0.98,
+      "sequence": 1050,
+      "eeg_value": 76.7,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:38.535Z",
+      "time_seconds": 1.00,
+      "sequence": 1051,
+      "eeg_value": 75.5,
+      "is_historic": false
+    }
+  ]

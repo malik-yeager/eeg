@@ -1,0 +1,37 @@
+[
+    {
+      "timestamp": "2025-09-21T11:51:37.535000Z",
+      "time_seconds": 0,
+      "sequence": 2001,
+      "impedance_value": 10.0,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:51:52.535000Z",
+      "time_seconds": 15,
+      "sequence": 2002,
+      "impedance_value": 17.0,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:52:07.535000Z",
+      "time_seconds": 30,
+      "sequence": 2003,
+      "impedance_value": 10.7,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:52:22.535000Z",
+      "time_seconds": 45,
+      "sequence": 2004,
+      "impedance_value": 7.1,
+      "is_historic": false
+    },
+    {
+      "timestamp": "2025-09-21T11:52:37.535000Z",
+      "time_seconds": 60,
+      "sequence": 2005,
+      "impedance_value": 8.6,
+      "is_historic": false
+    }
+  ]
